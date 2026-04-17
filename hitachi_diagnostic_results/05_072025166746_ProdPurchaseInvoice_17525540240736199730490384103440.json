@@ -1,0 +1,19 @@
+{
+    "file": "05_072025166746_ProdPurchaseInvoice_17525540240736199730490384103440.jpg",
+    "detected_header": {
+        "invoice_no": "HSN/SAC",
+        "invoice_date": "8-Aug-22"
+    },
+    "detected_totals": {
+        "grand_total": "65,500.00",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": "Sixty Five Thousand Five Hundred"
+    },
+    "items_count": 0,
+    "supplier_name": "NAV RANG wvvi0 vivo Pvt. tro. InvoleeNO TT aw -\u2014 =",
+    "buyer_name": "",
+    "raw_text_sneak": "ond\nGST No OBL = . : \u2014\n: ZiAAlAlcin] 2] sia falas fete, TAX Z\nBO EORCGDEBOUORDmE TAX IN oie Le\nNAV RANG wvvi0 vivo Pvt. tro. InvoleeNO TT aw -\u2014 =\nRegd : 0-10. VIKAS MARG, LAXMI! NAGAR, DELHI 110082 velco Nov oe 2\nSales office : 73. Vijay Block. Vikas Marg. Detni- 110082 Gu22-234515 ty\nTELE : 22440191, 22053039. 22457384/83\nMob . 9910148449. Website _ www.navrangay.com\nre 7 9719S446C0 dt $-Aug-22\nos oO\n* Description of Goods HSN/SAC Quantity Rate Dis. Amt.\n: + Kila. | Ref RBSOOPNDG-GBK B4a187 100"
+}

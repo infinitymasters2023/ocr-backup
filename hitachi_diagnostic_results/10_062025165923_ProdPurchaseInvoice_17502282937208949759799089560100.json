@@ -1,0 +1,19 @@
+{
+    "file": "10_062025165923_ProdPurchaseInvoice_17502282937208949759799089560100.jpg",
+    "detected_header": {
+        "invoice_no": "HSN/SAC",
+        "invoice_date": "4-70 19"
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "2",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 1,
+    "supplier_name": "NAVRANG woovinte pyr itp ee eae",
+    "buyer_name": "",
+    "raw_text_sneak": "NAVRANG woovinte pyr itp ee eae |\nTe ee HEAT AUR MAG AR TEEN TS A0G? ae aN \"\nwhat ae ae ee a a COAND HAAS |\nrd) 1\nDeecription of Goods HSN/SAC Quantity Rate Dis. Amt.\nwo PO OPNDE GOK hashes 4aNO fh ee Bate ay $5,508 ssi\nGycen are\nourreur CGSTAR Gs a te 4.995 72\nourpeulr SGST @ 9% Be 4,995.78\nHOUND OFF 4-70 19\nTote 4NO % 65,500\nfiat Ni pees Sunty Five Thousand Five Hundred Only Total\nP . toe + Taxatl \" Coot Tax a State Taw Cy\nAGENERAL\"\u2122\" HITACHI'*\"\u201cVOLTRS\u201d\u201d Gy\" WA rKcin\n\u2014 @.(}\u00a2 |LLOWD | Whislesel"
+}

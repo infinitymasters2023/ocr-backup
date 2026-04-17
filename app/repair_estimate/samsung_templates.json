@@ -1,0 +1,154 @@
+[
+    {
+        "id": "I_WAVE_SYSTEMS",
+        "keywords": ["I WAVE SYSTEMS", "KAYAMKULAM", "EST Form No"],
+        "service_center_name": "I WAVE SYSTEMS",
+        "customer_name_regex": "(?:To,\\n|TO,\\s*|TO\\s*\\n)\\s*([A-Z][A-Z\\s.]{2,40})\\n",
+        "customer_phone_regex": "(?:To,[\\s\\S]*?[A-Z][A-Z\\s.]{2,40}\\s*|MOB\\s*[:\\-]?\\s*|PH\\s*[:\\-]\\s*)\\n([6-9]\\d{9})",
+        "bill_no_regex": "EST\\s*Form\\s*No[:\\s]*(\\d+)",
+        "grand_total_regex": "Total\\s*Amount\\s*figures\\s*in\\s*Rs\\.\\s*([\\d,]+(:?\\.\\d{2})?)"
+    },
+    {
+        "id": "OM_COMPUTER",
+        "keywords": ["OM COMPUTER", "ESTIMATE CONFIRMATION"],
+        "service_center_name": "OM COMPUTER",
+        "customer_name_regex": "TO\\s*,?[\\s]+([A-Z\\s.]+)[\\s]+(?:[A-Z0-9-]+\\d{6}|MOB)",
+        "grand_total_regex": "\\bTOTAL[\\s=]+([\\d,]+(?:\\.\\d{2})?)\\b"
+    },
+    {
+        "id": "MOBILE_PLANET",
+        "keywords": ["MOBILE PLANET", "DS COMPLEX", "RAMGARH-829122", "RAMGARH"],
+        "service_center_name": "MOBILE PLANET",
+        "customer_name_regex": "NAME\\s*[&]\\s*ADDRESS\\s+OF\\s+THE\\s+BUYER[\\n\\r\\s]+([A-Z][A-Z\\s.]{2,35})[\\n\\r]",
+        "customer_phone_regex": "CONTACT\\s*NO\\s*[-\\u2013\\s]+([6-9]\\d{9})",
+        "model_regex": "MODEL\\s*NO[-\\s:.]+([S][M]-[A-Z0-9]{4,22})",
+        "serial_regex": "SERIAL\\s*NO[-\\s:.]*([RZ][A-Z0-9]{9,17})(?![\\w-])",
+        "imei_regex": "IMEI\\s*NO[-\\s:.]*([0-9]{14,15})",
+        "grand_total_regex": "TOTAL\\s*AMOUNT\\s*[=\\s]+([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "SA_COMMUNICATION",
+        "keywords": ["S A COMMUNICATION", "SA COMMUNICATION", "GAYA-823001", "A COMMUNICATION", "FOR SA COMMUNICATION"],
+        "service_center_name": "S A COMMUNICATION",
+        "customer_name_regex": "(?:^TO\\n|\\nTo\\n)([A-Z][A-Z\\s.]{3,30}?)\\n[A-Z]",
+        "bill_no_regex": "BILL\\s*NO[.:\\s\\-:]+([\\d]{6,15})",
+        "serial_regex": "S[LU][LN]?\\.?\\s*NO[\\s:\\-]*([RZ][A-Z0-9]{9,17})",
+        "grand_total_regex": "(?:TOTAL\\s*REPAIR|TOTAL)[^\\d\\n]{0,60}([\\d,]+(?:\\.\\d{2})?)",
+        "date_regex": "DATE\\s*[:\\-]*\\s*(\\d{1,2}[./-]\\d{1,2}[./-]\\d{4})"
+    },
+    {
+        "id": "DOT_COM_SYSTEMS",
+        "keywords": ["DOT COM SYSTEMS", "ADAM TOWER", "KOTTAYAM"],
+        "service_center_name": "DOT COM SYSTEMS",
+        "customer_name_regex": "TO,?\\s*MR\\s*/?\\s*MS[\\s\\n]+([A-Z\\s.]{3,40})[\\n\\r]+(?:MOB)",
+        "grand_total_regex": "(?:GRAND\\s*TOTAL|TOTAL\\s*AMOUNT\\s*FIGURES)[^\\d]*([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "XCELL_MOBILE",
+        "keywords": ["XCELL MOBILE", "VADAKKEPUTRATH", "MALAPPURAM"],
+        "service_center_name": "Xcell Mobile Care",
+        "parts_total_regex": "TOT+AL\\s*PARTS?[^\\d\\n]{0,100}([\\d,]+(?:\\.\\d{2})?)",
+        "labour_charge_regex": "LABOUR\\s*CHARGE[^\\d\\n]{0,100}([\\d,]+(?:\\.\\d{2})?)",
+        "grand_total_regex": "GRAND\\s*TOTAL[^\\d\\n]{0,100}([\\d,]+(?:\\.\\d{2}))",
+        "customer_name_regex": "CUSTOMER\\s*NAME[\\s:|\\-]+([A-Z\\s.]{3,40})(?:\\s+CLAIM|\\s+DATE|\\d|\\n)"
+    },
+    {
+        "id": "SOFYX_DEFAULT",
+        "keywords": ["SOFYX TECH", "JP TOWERS", "MULLACKAL", "SOFYX TECHNOLOGIES"],
+        "service_center_name": "SOFYX TECHNOLOGIES",
+        "customer_name_regex": "CUSTOMER\\s*NAME[\\s:|\\-]+([A-Z\\s.]{3,40})(?:\\s+CLAIM|\\s+DATE|\\d|\\n)",
+        "parts_total_regex": "PARTS\\s*TOTAL[^\\d\\n]{0,100}([\\d,]+\\.\\d{2})",
+        "labour_charge_regex": "LABOUR\\s*CHARGE(?:\\s*\\([^)]*\\))?[^\\d\\n]{0,100}([\\d,]+(?:\\.\\d{2})?)",
+        "grand_total_regex": "GRAND\\s*TOTAL[^\\d\\n]{0,100}([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "GALAXY_WORD",
+        "keywords": ["GALAXY WORD", "TIMAT E NEER", "NEER REPORT", "PERINTHALMANNA"],
+        "service_center_name": "GALAXY WORD",
+        "customer_name_regex": "(?:DATE:[\\d-]+\\n|\\nTo\\n)([A-Z\\s]+?)(?:\\n|PH:)",
+        "model_regex": "Mode[lI]\\s*N[Oo\\.][\\s.,]*([A-Z0-9-]{5,20})",
+        "serial_regex": "Sena\\s*N[il]\\s*([A-Z0-9]{9,15})",
+        "grand_total_regex": "(?:GRAN[DT]\\s*TOTAL|GRANT\\s*TOTAL)[^\\d]*([\\d,]+(?:\\.\\d{2})?)",
+        "parts_total_regex": "SUB[-\\s]?TOTAL[^\\d\\n]{0,40}([\\d,]+\\.\\d{2})",
+        "labour_charge_regex": "SERVICE\\s*CHARGE[^\\d\\n]{0,40}([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "INFINITY_ASSURANCE",
+        "keywords": [
+            "INFINITY ASSURANCE", "Infinity Assycance Solubans", "INFINITY ASSYCANCE SOLUBANS",
+            "INFINUTY ASSURANCE", "OTAADC147008", "07AAQCI4700R", "O7AA0CI4700R", "O7AAQCH4700R",
+            "ASSYCANCE SOLUBANS", "24 US COMPLEX"
+        ],
+        "service_center_name": "Infinity Assurance Solutions",
+        "customer_name_regex": "C[/\\\\][O0][.\\s]*(?:MR\\.?|MS\\.?)?[-:\\s]*([A-Z][A-Z\\s.]{2,35}?)\\s*(?:MOB|PH)",
+        "bill_no_regex": "(?:BILL|TENT)\\s*NO[.\\s\\-:]*([\\d]{7,15})",
+        "serial_regex": "S[LN][\\s.NO:\\-]+([RZ9][A-Z0-9]{8,17})|SLND[.\\s:\\-]+([RZ9][A-Z0-9]{8,17})",
+        "grand_total_regex": "TOTAL\\s*REPAIR(?:\\s*CHARGES?)?[^\\d\\n]{0,80}([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "STAR_VISION",
+        "keywords": ["STAR VISION", "STAP VISION", "10AMDPA7797H225"],
+        "service_center_name": "STAR VISION",
+        "grand_total_regex": "(?:repair|REPAIR)\\s*cost[^\\d\\n]{0,30}([\\d,\\.]+)",
+        "model_regex": "Sub[;:]?\\s*Estimate\\s+of\\s+repair\\s*[:\\-]*\\s*([A-Z0-9-]+)|Modet\\s+No[-:\\s]+([A-Z0-9-]+)"
+    },
+    {
+        "id": "TELIT_TELECOM",
+        "keywords": ["TELIT TELECOM", "THAZHEPALAM", "TIRUR"],
+        "service_center_name": "SAMSUNG SERVICE CENTER (TELIT)",
+        "customer_name_regex": "Customer\\s*Nar?he\\s+([A-Z\\s]+)Claim",
+        "grand_total_regex": "GRAND\\s*TOTAL[^\\d]*([\\d,]+\\.\\d{2})"
+    },
+    {
+        "id": "THE_MOBINET",
+        "keywords": ["THE MOBINET", "BRAHMAPUR", "21AFPPR4474"],
+        "service_center_name": "THE MOBINET",
+        "serial_regex": "Serial\\s*Number[-\\s]*([RZ][A-Z0-9]{9,17})",
+        "grand_total_regex": "(?:TOTAL|TOTA)[^\\d\\n]{0,40}([\\d,]+\\.\\d{2})"
+    },
+    {
+        "id": "ZEV_COOL",
+        "keywords": ["ZEV COOL", "ZARCORA", "MAZARIBAQN"],
+        "service_center_name": "Zev Cool Service Centre",
+        "grand_total_regex": "GRAND\\s*TOTAL[^\\d]{0,20}([\\d,]+(?:\\.\\d{1,2})?)"
+    },
+    {
+        "id": "SHANKAR_ENTERPRISES",
+        "keywords": ["SHANKAR ENTERPRISES", "LAKHISARAI", "354922133194099"],
+        "service_center_name": "SHANKAR ENTERPRISES",
+        "customer_name_regex": "DEALER\\s*NAME\\s*[:\\-]+\\s*([A-Z][A-Z\\s.]{2,35}?)",
+        "grand_total_regex": "(?:PARTS?\\s*TOTAL|TOTAL)[^\\d\\n]{0,50}([\\d,]+\\.\\d{2})"
+    },
+    {
+        "id": "MAA_VINDHWASANI",
+        "keywords": ["MAA VINDHWASANI", "MAA VINOHWASANI", "VINDHWASANI ENTERPRISES"],
+        "service_center_name": "MAA VINDHWASANI ENTERPRISES",
+        "customer_name_regex": "C[/\\\\][O0][.\\s]*(?:MR\\.?)?[-:\\s]*([A-Z][A-Z\\s.]{2,35}?)\\s*(?:MOB|PH)",
+        "bill_no_regex": "BILL\\s*NO[.\\s\\-:]*([\\d]{8,15})",
+        "grand_total_regex": "(?:TOTAL\\s*REPAIR|TOTAL)[^\\d\\n]{0,60}([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "WECARE_SERVICES",
+        "keywords": ["WECARE", "WE CARE", "WECARE YY"],
+        "service_center_name": "WECARE SERVICES",
+        "grand_total_regex": "(?:TOTAL|PARTS)[^\\d\\n]{0,50}([\\d,]+\\.\\d{2})"
+    },
+    {
+        "id": "SAMKY_DIGITAL",
+        "keywords": ["SAMKY DIGITAL", "SAMKY"],
+        "service_center_name": "SAMKY DIGITAL",
+        "grand_total_regex": "(?:GRAND\\s*TOTAL|TOTAL\\s*AMOUNT)[^\\d\\n]{0,50}([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "COMMUNICATION_CITY",
+        "keywords": ["COMMUNICATION CITY"],
+        "service_center_name": "COMMUNICATION CITY",
+        "grand_total_regex": "(?:GRAND\\s*TOTAL|TOTAL)[^\\d\\n]{0,50}([\\d,]+(?:\\.\\d{2})?)"
+    },
+    {
+        "id": "KONKAN_CENTRE",
+        "keywords": ["KONKAN CENERE", "KONKAN CENTRE", "KONKAN CENTER"],
+        "service_center_name": "KONKAN CENTRE",
+        "grand_total_regex": "(?:GRAND\\s*TOTAL|TOTAL\\s*AMOUNT)[^\\d\\n]{0,50}([\\d,]+(?:\\.\\d{2})?)"
+    }
+]

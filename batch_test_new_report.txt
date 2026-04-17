@@ -1,0 +1,309 @@
+
+======================================================================
+FILE 01: 022026175393_RepairEstt_inbound8628482771808628906.jpg
+======================================================================
+  DETECTED  score=1/16 (6%)
+
+  document_info.date                : ❌ null
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ REPAIR
+  service_center.gstin               : ❌ null
+  service_center.phone               : ❌ null
+  customer.name                : ❌ null
+  customer.phone               : ❌ null
+  device.model_number        : ❌ null
+  device.serial_number       : ❌ null
+  device.imei                : ❌ null
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ❌ null
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 02: 022026175818_RepairEstt_IMG-20260323-WA0050.jpg
+======================================================================
+  DETECTED  score=10/16 (62%)
+
+  document_info.date                : ✅ 19.03.2026
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ GUJRAT LODGE, CHECK POST
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 7319907788
+  customer.name                : ✅ SONU NAYAK
+  customer.phone               : ✅ 7319907788
+  device.model_number        : ✅ GALAXY E166
+  device.serial_number       : ✅ R9ZYSOM8JEV
+  device.imei                : ✅ 356616532008094
+  totals.parts_total         : ✅ 542.93
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ✅ 542.93
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (3):
+    [1] part=GH81-27364A desc=MIDDLE FRAME total=365.38
+    [2] part=GH81-27193A desc=BACKGLASS TAPE total=106.41
+    [3] part=GH81-26713A desc=BATTERY TAPE total=71.14
+
+======================================================================
+FILE 03: 032026-176812_1774262454897-2bac51d1-b477-416f-831c-1a670423ca99.pdf
+======================================================================
+  DETECTED  score=9/16 (56%)
+
+  document_info.date                : ✅ 19/03/2026
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ YOUR SAMSUNG
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 9747222617
+  customer.name                : ✅ ANEESH PILLAI
+  customer.phone               : ✅ 9747222617
+  device.model_number        : ✅ SM-F741BLGAINS
+  device.serial_number       : ❌ null
+  device.imei                : ✅ 355951710527214
+  totals.parts_total         : ✅ 19,914.94
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ✅ 27,653.00
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (2):
+    [1] part=GH82-35014D desc=GH82-35014D total=19823.5
+    [2] part=GH62-35143A desc=GH62-35143A total=91.44
+
+======================================================================
+FILE 04: 032026176221_RepairEstt_New_Doc_03-20-2026_17.53.pdf
+======================================================================
+  DETECTED  score=5/16 (31%)
+
+  document_info.date                : ✅ 20.83.2026
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ✅ 4432040364
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ ESTIMETE LETTER :
+  service_center.gstin               : ❌ null
+  service_center.phone               : ❌ null
+  customer.name                : ❌ null
+  customer.phone               : ❌ null
+  device.model_number        : ✅ SM-A166PZKHINS
+  device.serial_number       : ✅ R9ZY60EGH2V
+  device.imei                : ❌ null
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ❌ null
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 05: 032026176351_RepairEstt_OM_PRAKASH_A176.pdf
+======================================================================
+  DETECTED  score=11/16 (69%)
+
+  document_info.date                : ✅ 16.03.2026
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ SAMKY DIGITAL
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 7319907788
+  customer.name                : ✅ OM PRAKASH
+  customer.phone               : ✅ 7319907788
+  device.model_number        : ✅ GALAXY A176B
+  device.serial_number       : ✅ RZCY81PN5JJ
+  device.imei                : ✅ 355963801779588
+  totals.parts_total         : ✅ 6,286.20
+  totals.labour_charges      : ✅ 350.00
+  totals.grand_total         : ✅ 7,830.71
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (7):
+    [1] part=GH82-38045A desc=OCTA total=3905.6
+    [2] part=GH81-27932A desc=BACKGLASS TAPE total=89.17
+    [3] part=GH02-27537A desc=BATTERY TAPE total=28.77
+    [4] part=GH98-50411A desc=CAMERA LENS total=144.62
+    [5] part=GH82-38078A desc=BATTERY total=1489.18
+    [6] part=GH96-20600A desc=SUB PBA total=333.24
+    [7] part=GH96-18438A desc=CAMERA total=295.62
+
+======================================================================
+FILE 06: 032026176364_RepairEstt_Screenshot_20260318_132658.jpg
+======================================================================
+  DETECTED  score=5/16 (31%)
+
+  document_info.date                : ✅ 8.03.2026
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ ABHISHEK KUMAR
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 7562050577
+  customer.name                : ❌ null
+  customer.phone               : ✅ 7562050577
+  device.model_number        : ❌ null
+  device.serial_number       : ❌ null
+  device.imei                : ✅ 350349620066008
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ❌ null
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 07: 032026176373_RepairEstt_IMG_20260318_144907.jpg
+======================================================================
+  DETECTED  score=6/16 (38%)
+
+  document_info.date                : ✅ 09.03.2026
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ THE MOBINET
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 9015459558
+  customer.name                : ❌ null
+  customer.phone               : ❌ null
+  device.model_number        : ✅ SM-S938BZSBINS
+  device.serial_number       : ✅ RZCY21DK3XD
+  device.imei                : ✅ 352901545955885
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ❌ null
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 08: 032026176429_RepairEstt_27951.jpg
+======================================================================
+  DETECTED  score=5/16 (31%)
+
+  document_info.date                : ✅ 19.03.2008
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ✅ 4431524572
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ Zev Cool Service Centre
+  service_center.gstin               : ❌ null
+  service_center.phone               : ❌ null
+  customer.name                : ❌ null
+  customer.phone               : ❌ null
+  device.model_number        : ❌ null
+  device.serial_number       : ❌ null
+  device.imei                : ❌ null
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ✅ 550.00
+  totals.grand_total         : ✅ 717.00
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 09: 032026176435_RepairEstt_ESTIMAT.jpg
+======================================================================
+  DETECTED  score=9/16 (56%)
+
+  document_info.date                : ✅ 18.03.2026
+  document_info.bill_no             : ✅ 4431925168
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ Infinity Assurance Solutions
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 6209390735
+  customer.name                : ✅ ABHIESHIINGH
+  customer.phone               : ✅ 6209390735
+  device.model_number        : ✅ SM-SOZIBIKCINS
+  device.serial_number       : ✅ RZCYSOXEMON
+  device.imei                : ✅ 351373120363166
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ❌ null
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 10: 032026176597_RepairEstt_inbound7087839365318650375.jpg
+======================================================================
+  DETECTED  score=9/16 (56%)
+
+  document_info.date                : ✅ 17.03.2026
+  document_info.bill_no             : ✅ 443188631
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ S A COMMUNICATION
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 9113446976
+  customer.name                : ✅ SUMAN BHARTI
+  customer.phone               : ✅ 9113446976
+  device.model_number        : ✅ SM-A266BLGMINS
+  device.serial_number       : ✅ RZCY5224M1L
+  device.imei                : ✅ 359359371865459
+  totals.parts_total         : ❌ null
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ❌ null
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (0):
+
+======================================================================
+FILE 11: 032026176634_ProdPurchaseInvoice_Scanned_20260321-1426_1.pdf
+======================================================================
+  DETECTED  score=8/16 (50%)
+
+  document_info.date                : ✅ 20/44.5333
+  document_info.bill_no             : ❌ null
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ COMMUNICATION CITY
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 8574447161
+  customer.name                : ❌ null
+  customer.phone               : ❌ null
+  device.model_number        : ✅ SM-E556BZKCINS
+  device.serial_number       : ❌ null
+  device.imei                : ✅ 385744471612014
+  totals.parts_total         : ✅ 6,697.66
+  totals.labour_charges      : ✅ 550.00
+  totals.grand_total         : ✅ 6,552.45
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (3):
+    [1] part=GH81-25791A desc=GH81-25791A total=6420.66
+    [2] part=GH81-25824A desc=Sve JOM-FRAME_MIDDLE_SM-M556_ZK total=174.52
+    [3] part=GH81- 2758484 desc=GH81- 2758484 total=102.48
+
+======================================================================
+FILE 12: 032026176637_RepairEstt_IMG-20260322-WA0024.jpg
+======================================================================
+  DETECTED  score=9/16 (56%)
+
+  document_info.date                : ❌ null
+  document_info.bill_no             : ✅ 4432047729
+  document_info.job_no              : ❌ null
+  document_info.claim_no            : ❌ null
+  service_center.name                : ✅ Infinity Assurance Solutions
+  service_center.gstin               : ❌ null
+  service_center.phone               : ✅ 8862802221
+  customer.name                : ✅ DHIRENDRA KUMAR
+  customer.phone               : ✅ 8862802221
+  device.model_number        : ✅ SM-ALGEPZ0BINS
+  device.serial_number       : ✅ ROZYZOMPFIZ
+  device.imei                : ❌ null
+  totals.parts_total         : ✅ 5,072.49
+  totals.labour_charges      : ❌ null
+  totals.grand_total         : ✅ 6,338.44
+  totals.amount_in_words     : ❌ null
+
+  ITEMS (2):
+    [1] part=GH81-27015A desc=OCTALCO total=4639.61
+    [2] part=GH81-26770A desc=GH81-26770A total=432.88
+
+======================================================================
+FILE 13: 032026176652_RepairEstt_New_Doc_03-19-2026_17.55_1.pdf
+======================================================================

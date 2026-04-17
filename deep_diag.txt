@@ -1,0 +1,476 @@
+
+======================================================================
+FILE: 022026175393_RepairEstt_inbound8628482771808628906.jpg
+======================================================================
+
+-- SUB LINE:
+  'SUB: Estimate for Repair'
+
+-- TOTAL:
+  'Total :'
+
+-- RS_AMOUNT:
+  'RS ena'
+  'Rs 1AS26.34'
+
+======================================================================
+FILE: 022026175818_RepairEstt_IMG-20260323-WA0050.jpg
+======================================================================
+
+-- DATE:
+  'DATE: 19.03.2026'
+
+-- SUB LINE:
+  'SUB: YOUR PRODUCT SAMSUNG GALAXY E166(E!66P)BEARING'
+
+-- CUSTOMER:
+  'Dear Sir,'
+
+-- CUSTNAME:
+  'TO,'
+  'to the captioned subject.'
+  'to the confirmation at the earliest.'
+
+-- SERIAL:
+  'SL NO: R9ZYSOM8JEV. IMEI NO:- 356616532008094'
+  'SL.No. | Part no. Part Description TOTAL'
+
+-- TOTAL:
+  'TOTAL'
+  'TOTAL SS 265.17'
+  'ToTAL T8859 |'
+
+======================================================================
+FILE: 032026-176812_1774262454897-2bac51d1-b477-416f-831c-1a670423ca99.pdf
+======================================================================
+
+-- DATE:
+  'Dated: 19/03/2026, For your Samsung'
+
+-- CUSTNAME:
+  'to rectify the unit, Please find the Approximate Estimation for'
+  'to\npf ot or'
+
+-- TOTAL:
+  'Total Amount figures in Rs. 27653'
+
+-- RS_AMOUNT:
+  'Rs.'
+  'Rs IN% | IN% {VALUE |vALUE| [tl'
+  'Rs. 27653'
+
+======================================================================
+FILE: 032026176221_RepairEstt_New_Doc_03-20-2026_17.53.pdf
+======================================================================
+
+-- DATE:
+  'DATED 20.83.2026'
+  'date for your approval.'
+
+-- SUB LINE:
+  'Sub: Repair of your Handset Model No. SM-A166PZKHINS SL.NO- R9ZY60EGH2V IMEI'
+
+-- CUSTNAME:
+  'To DATED 20.83.2026'
+  'to inform you that our engineer has checked & found that your h'
+  'to repair your handset below.'
+
+-- SERIAL:
+  'SL.NO- R9ZY60EGH2V IMEI'
+
+-- GSTIN:
+  'GSTIN 1OAHLPR48S7 120'
+
+-- LABOUR:
+  'labour is involved we will give you a revised estimate letter at a'
+
+-- RS_AMOUNT:
+  'Rs.)'
+
+======================================================================
+FILE: 032026176351_RepairEstt_OM_PRAKASH_A176.pdf
+======================================================================
+
+-- DATE:
+  'DATE: 16.03.2026'
+
+-- SUB LINE:
+  'SUB: YOUR PRODUCT SAMSUNG GALAXY A176B (A176) BEARING'
+
+-- CUSTOMER:
+  'Dear Sir,'
+
+-- CUSTNAME:
+  'TO,'
+  'to the captioned subject.'
+  'to the confirmation at the earliest.'
+
+-- SERIAL:
+  'SL NO: RZCY81PN5JJ, IMEI NO: , 35596380177958'
+
+-- GRAND:
+  'GRAND TOTAL 7830.71'
+
+-- TOTAL:
+  'TOTAL'
+  'TOTAL 6286.2'
+  'TOTAL 7830.71'
+
+-- LABOUR:
+  'LABOUR COST 350'
+
+======================================================================
+FILE: 032026176364_RepairEstt_Screenshot_20260318_132658.jpg
+======================================================================
+
+-- DATE:
+  'DATE-(8.03,2026'
+
+-- TOTAL:
+  'Total tieuet fn'
+
+-- RS_AMOUNT:
+  'rs'
+  'Rs)'
+
+======================================================================
+FILE: 032026176373_RepairEstt_IMG_20260318_144907.jpg
+======================================================================
+
+-- DATE:
+  'DATE-09.03.2026'
+  'Dated 09.03 2026'
+  'Dated 09.03.2026 . In respect of your handset bearing Model'
+
+-- CUSTNAME:
+  'to your work order details Dated 09.03.2026 . In respect of you'
+  'to the'
+  'to inform you this was only estimate amount our service'
+
+-- SERIAL:
+  'Serial Number-RZCY21DK3XD and IMEI NO 35290154'
+  'SLNO Part Description Price (Rs)'
+
+-- GSTIN:
+  'GST. NO-21AFPPR4474P120'
+
+-- TOTAL:
+  'total repaic is given as under.'
+
+-- RS_AMOUNT:
+  'rs bas reference to your work order details Dated 09.03.2026 .'
+  'Rs)'
+  'rs.we would like to inform you this was only estimate amount ou'
+
+======================================================================
+FILE: 032026176429_RepairEstt_27951.jpg
+======================================================================
+
+-- DATE:
+  'DATE 1903 2008 e Cones'
+
+-- CUSTOMER:
+  'Dear Sir,'
+
+-- CUSTNAME:
+  'TO\nRALRAORA jeceroeys'
+  'to your hendeet bearing eer ey BO71EZAWINS IMEI Number aaa'
+  'to the above call No. 4431524572 Need to replaced OLED, OLED KI'
+
+-- GRAND:
+  'GRAND TOTAL 717 \\eosz03 7 t'
+
+-- TOTAL:
+  'total repair is given as under.'
+  'TOTAL REPAIRING'
+  'TOTAL 717 \\eosz03 7 t'
+
+-- LABOUR:
+  'LABOUR CHARGE ~ 550.00 ,'
+
+-- RS_AMOUNT:
+  'rs'
+  'rs, our service center will call you up and inform you of the '
+  'rs and the amount you would need to deposit at the time of tak'
+
+======================================================================
+FILE: 032026176435_RepairEstt_ESTIMAT.jpg
+======================================================================
+
+-- DATE:
+  'DATE 1803 2026'
+  'date for your opp‘oval'
+
+-- BILL:
+  'BILL NO - 4431925168 DATE 1803 2026'
+
+-- SUB LINE:
+  'Sub: Repalr of your Handset Model No, +SM-SOZIBIKCINS, SLND - RZCYSOXEMON, IMEI NO, - 351373120363166'
+
+-- CUSTNAME:
+  'To BILL NO - 4431925168 DATE 1803 2026'
+  'to Jasola Apollo Metro Station,'
+  'to inform you that our engineer has checked & found that your H'
+
+-- SERIAL:
+  'SLND - RZCYSOXEMON, IMEI NO, - 3513731203631'
+
+-- GSTIN:
+  'GSTIN -O7AA0CI4700R 178'
+
+-- TOTAL:
+  'Total Repair'
+
+======================================================================
+FILE: 032026176597_RepairEstt_inbound7087839365318650375.jpg
+======================================================================
+
+-- DATE:
+  'DATE : 17.03.2026'
+  'date for your approval.'
+
+-- BILL:
+  'BILL NO. -443188631'
+
+-- SUB LINE:
+  'Sub: Repair of your Handset'
+
+-- CUSTNAME:
+  'to inform you that our engineer has checked & found that yo'
+  'to kindly confirm this repair estimate within 7 days of the rec'
+
+-- SERIAL:
+  'SUL.NO-RZCY5224M1L, IMEI NO. -359359371865459'
+
+-- TOTAL:
+  'Total Amount (in Rs.)'
+
+-- RS_AMOUNT:
+  'Rs.)'
+  'rs Gas Pp'
+
+======================================================================
+FILE: 032026176634_ProdPurchaseInvoice_Scanned_20260321-1426_1.pdf
+======================================================================
+
+-- DATE:
+  'Date 03/03, ° 025'
+
+-- CUSTNAME:
+  'To atl 21.03 2026'
+  'to inform you that our enginger has checked & Jound that your h'
+  'to kindly conftiem this tepair estimate within 7 days of the te'
+
+-- SERIAL:
+  'SLNO- RYZYA0V SANDS'
+
+-- TOTAL:
+  'Total Repair Charges 6552.45'
+  'Total 9) 499'
+
+-- LABOUR:
+  'Labour Charge _. \\ 550'
+  'labour s mohed we wil PvE you a revised'
+
+-- RS_AMOUNT:
+  'RSN- ~°~ * ™ né! aoe oo'
+
+======================================================================
+FILE: 032026176637_RepairEstt_IMG-20260322-WA0024.jpg
+======================================================================
+
+-- DATE:
+  'date for your approval'
+
+-- BILL:
+  'BILLNO - 4432047729 OATE 2003 2026'
+
+-- SUB LINE:
+  'Sub: Repair of your Handset Model No. -SMM-AlGEPZ0BINS, SL.NO - ROZYZOMPFIZ, IME! NO. - 35190942575601)'
+
+-- CUSTOMER:
+  'C/O. Mr-DHIRENDRA KUMAR MOB: 8862802221'
+
+-- CUSTNAME:
+  'To BILLNO - 4432047729 OATE 2003 2026'
+  'C/O. Mr-DHIRENDRA KUMAR MOB: 8862802221'
+  'to tasola Apollo Metro Station,'
+
+-- SERIAL:
+  'SL.NO - ROZYZOMPFIZ, IME! NO. - 3519094257560'
+  'S/N \\ go'
+
+-- GSTIN:
+  'GSTIN -O7AAQCH4700R $20'
+
+-- TOTAL:
+  'Total Repair 6338.44'
+
+======================================================================
+FILE: 032026176652_RepairEstt_New_Doc_03-19-2026_17.55_1.pdf
+======================================================================
+
+-- DATE:
+  'DATE: 19.03.2026'
+  'date for your approval.'
+
+-- BILL:
+  'BILL NO:-4432001853'
+
+-- CUSTNAME:
+  'To\nBILL NO:-4432001853'
+
+-- SERIAL:
+  'SL.NO-RZCY313J24N, IMEI NO.-353201661305935'
+
+-- TOTAL:
+  'Total Amount (in Rs.)'
+  'Total Part Price'
+  'Total Repair'
+
+-- LABOUR:
+  'Labour Charge'
+
+-- RS_AMOUNT:
+  'Rs.)'
+  'Rs)'
+  'Rs)'
+
+======================================================================
+FILE: 032026176658_RepairEstt_IMG-20260318-WA0033.jpg
+======================================================================
+
+-- CUSTNAME:
+  'To | tier Seagate tomer owaw nieve a ty | 9s [an | os] een | ia'
+
+======================================================================
+FILE: 032026176696_RepairEstt_IMG-20260319-WA0111.jpg
+======================================================================
+
+-- DATE:
+  'DATE : 19.03.2026'
+
+-- CUSTNAME:
+  'to the Service Order No:4431972756 .n Roeper Tafycus ied ce of '
+  'to tre 3h “ee'
+  'to kindly confym on the above estmate. so Ihat we Could cary ou'
+
+-- GSTIN:
+  'GST NO:3200F PP9875P12)'
+
+-- TOTAL:
+  'Total Part Cost _ T5290.02'
+  'Total 8785.02'
+
+-- LABOUR:
+  'lability of spares'
+
+-- RS_AMOUNT:
+  'rs'
+
+======================================================================
+FILE: 032026176768_RepairEstt_8a4f8fc0-5404-4021-8f36-e1cd0d6dd2fb.jpeg
+======================================================================
+
+-- DATE:
+  'Date 18.03.2026'
+  'date of Issue.'
+  'Date Le'
+
+-- CUSTOMER:
+  'CUSTOMER SERVICE'
+  'customer for vanavon up tc 15%. However, revised estimate will be given to the'
+  'customer for approval, on variavon above 15% of this csunate ed'
+
+-- CUSTNAME:
+  'to be'
+  'to the'
+  'to be pardon'
+
+-- LABOUR:
+  'lability of spare parts'
+
+-- RS_AMOUNT:
+  'rst Moor 1/166,)0 Towers'
+
+======================================================================
+FILE: 032026176774_RepairEstt_WhatsApp_Image_2026_03_23_at_6_46_39_PM.jpeg
+======================================================================
+
+-- CUSTNAME:
+  'to inform you that our engineer has checked & that haadset'
+  'TO ee erclene request yun wy uscy confirm Gm Cope IA WHOS'
+
+-- TOTAL:
+  'Total Asean |'
+
+-- RS_AMOUNT:
+  'rsty'
+
+======================================================================
+FILE: 032026176775_RepairEstt_IMG_20260319_130614_1.jpg
+======================================================================
+
+-- SUB LINE:
+  'SUB: -ESTIMATE CONFIRMATION REQUIRED'
+
+-- CUSTOMER:
+  'Dear Sir,'
+  'Customer price) (Rs) |'
+
+-- CUSTNAME:
+  'to your HHP complain no—4431979384 , Model no- SM-S938BZBBINS a'
+  'to the above call. Piease be informed that we'
+  'to kindly confirm on the above estimate. so that we could carry'
+
+-- SERIAL:
+  'serial'
+
+-- GSTIN:
+  'GSTIN: 2LAMBPMS677L1Z7'
+
+-- TOTAL:
+  'total repair is given as under'
+  'TOTAL 3848.80'
+
+-- RS_AMOUNT:
+  'Rs) |'
+  'rs.'
+
+======================================================================
+FILE: 032026176790_RepairEstt_IMG_20260320_132548_1.jpg
+======================================================================
+
+-- DATE:
+  'DATE -20.03.2026'
+
+-- SUB LINE:
+  'Sub: - ESTIMATE LETTER'
+
+-- CUSTOMER:
+  'Dear sir/Mam,'
+
+-- CUSTNAME:
+  'to your complaint for mobile phone bearingModel: SM-AITEBZKLINU'
+  'TO 3905.60'
+  'to kindly conform on the above estimate, So that we could carry'
+
+-- GSTIN:
+  'GSTIN = DIANTPM211 73120'
+
+-- RS_AMOUNT:
+  'rs. On'
+  'rs, Our Service Center will call you up & inform you of the ac'
+  'rs & the'
+
+======================================================================
+FILE: 032026176873_RepairEstt_IMG-20260323-WA0031.jpg
+======================================================================
+
+-- DATE:
+  'DATED. 23.03 2026'
+  'date for your approval.'
+
+-- CUSTNAME:
+  'to inform you that our engineer has checked & found that your P'
+  'to kindly confirm this repair estimate within 7 days of the rec'

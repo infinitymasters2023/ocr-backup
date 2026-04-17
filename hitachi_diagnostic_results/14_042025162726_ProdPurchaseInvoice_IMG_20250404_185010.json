@@ -1,0 +1,19 @@
+{
+    "file": "14_042025162726_ProdPurchaseInvoice_IMG_20250404_185010.jpg",
+    "detected_header": {
+        "invoice_no": "",
+        "invoice_date": "12/04/2022"
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": ".",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 0,
+    "supplier_name": "STAGE ALS IN ELECTRONICS & DOMESTIC APPLIANCES BMEFENBTCAaPMONTROH >",
+    "buyer_name": "2 SAMIE ALT Name DAMIB AT",
+    "raw_text_sneak": "1\n~ \u00abTAX INVOICE CUM DELIVERY CHALLAN Original tor Bacipent\nP\u2019 T AHELERAPH AIEEGHqUDy\nOMELIDIIC HE NTPICI AR\n. . famemakers you can rely on EEHA\nSTAGE ALS IN ELECTRONICS & DOMESTIC APPLIANCES BMEFENBTCAaPMONTROH >\nGSTIN: 19AA0CKO715C1 2K CIN: U3Z109WB2001PTCOS2838 AUEHADNOERELMORHED -\n% BRANCH: BECKBAGAN SHOWROOM NUBUNIS N\nBranch Address 37.0YEO AMIR ALL avenue nit MITHAL SWE spor ear ca ODL AS PL ELHUL HKALE GS\n~ Phe ne FEOLOB NCL PGUSCATE Fe Ute meree Te os ce oetronee C2\" PO DDORINNSADCENGPAL"
+}

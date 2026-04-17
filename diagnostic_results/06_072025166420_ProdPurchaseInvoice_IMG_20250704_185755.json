@@ -1,0 +1,16 @@
+{
+    "file": "06_072025166420_ProdPurchaseInvoice_IMG_20250704_185755.jpg",
+    "raw_ocr": "; ~~ FxXCINVOICE CUM DELIVERY CALLAN\u201d \u2014-\u2014 \u2014onginstorm Redien\nH at r\n' RAIPUR ELE CS PVT. LTD\n\\ .\n| SERAMPORE\nj Adsess 469.67 TAD BAMESE, Sega ae sic 712307\nL Ehoun Shih SLL, ep eS ASH) Ee enue ry itapure ecltos va ot GSTIN NO: 19AACCRI735Q174\nType of Invoice > FINANCE. Transportation Mode: &; Koad _ 7\n' Tavolce No, + SRW/SA2425/00513 Vehicle No. P MABIG S62\n| Invoice Date + 20/04/2024 Date of Supply F IGaeroed |\n| Against Order No + SRW/S02425/00345 Place of Supply POWESL SSnGALEro: |\n| over Dote : 06/04/2028 Financer\u2019s Name PORES URS BAG OED oe\n\u2014- a - ta)\u201dC\u201d~SOS\u201d\u201d\u201d\u201d Dts of Conse eR eee,\n| , Qctaiis of Receiver (Bulina Addiess) Qetails. ot Consignee(Shipaing Address)\nHirer + RABE SUMaR ReaaAt, Name FRAST KUMAR Raita i\nAddress EEA SU8U Sanory ROK SERAME ORE Laat Address 282A GUKL SAREE Moat wean LAL PHAVES !\n| MASANMGSSoLe nab dee PAUAR OMGCOMO BAN cag bin billy\n: Contare No tsi eee srry ten \u201cContact No: vitstuiars, a2) sarees |\n| State PYEEST tal, State Code: s+ | Stote POULT RESGAL State Code sts 1\n. ot a \u2014\u2014 \u2014\u2014 -\ni to Description HSN [Qty/Bawe Price] Taxabie cesn Case sear Amount\nPr yo _ Value .e i _\nREACH ACs RAR TT TSPCHISE Ibe Pree en uGP Ea ve] 33] coral nee\nI luz . Ute: a ote\n(RAC Scone: | 0:3 . |\nPe [AURIS AC RAG Erewcule - Bas. | Le esos esas ed bto eee aa) nrg) Haag BOSE |\n| [shan GElseC AISE cs ue | !\n| 1\n| !\nLj | j\n7 |\nj--}\u2014 \u2014\u2014______ co ==} \\ jt\nr oe aT wes1s.62] | 385715) 992,19 | 3650000]\n1\n| Yotat: Rupees thety Sm Thousasd Pye Murdeed Oely z 3650.00\n[]PAYMENT ~~\nij Payment Ref.No Cheque AuthNo. Bank Name Card Type Branch Name Total Coupontype Amount || i\nU1 type Date Coupon i |\nmy Do WaBAgD G4 \u00a9) PE pp\nLy ake AUW32 G5 0a 24 wr 3t lees |\nI | LS cate . \u2014 Vl\n' ADVANCE RECEIPT DETAILS 1\nTTT |\n| | Advance Receipt No Adv. Receipt Date Adv. Receipt Valuc | 1\n\u2014_-\u2014\u2019?\u2014a\u2014\u2014X\u2014\u201c\u2014 ess ees\nI\nee\nROD) Sem\n| EXCHANGE PRODL CLE DL TAILS 1 f\nDT\n| Product Name Old Description Qty Rate Value | |\n; _ ee 4 :\npT ENCE METALS |\nPe ee OCS DBE: 1795.6 FINANCE DUE ANOUNT: 21615.00\nP",
+    "samsung_repair": {
+        "detected": true,
+        "score": 9
+    },
+    "samsung_invoice": {
+        "invoice_no": "",
+        "buyer": ""
+    },
+    "oppo_repair": {
+        "order_number": "",
+        "sum": "21615.00"
+    }
+}

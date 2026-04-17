@@ -1,0 +1,19 @@
+{
+    "file": "01_092025168803_ProdPurchaseInvoice_Chhandashreedas.pdf",
+    "detected_header": {
+        "invoice_no": "",
+        "invoice_date": ""
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 0,
+    "supplier_name": "6936",
+    "buyer_name": "",
+    "raw_text_sneak": "TO\n\n6936\n"
+}

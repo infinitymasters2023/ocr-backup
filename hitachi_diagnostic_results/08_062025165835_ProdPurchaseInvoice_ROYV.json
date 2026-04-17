@@ -1,0 +1,19 @@
+{
+    "file": "08_062025165835_ProdPurchaseInvoice_ROYV.pdf",
+    "detected_header": {
+        "invoice_no": "SRW/SA2425/01368",
+        "invoice_date": "24-04-2024"
+    },
+    "detected_totals": {
+        "grand_total": "37,310.00",
+        "taxable_amount": "",
+        "total_cgst": "8",
+        "total_sgst": "8",
+        "total_igst": "",
+        "amount_in_words": "Thirty Seven Thousand Three Hundred Ten"
+    },
+    "items_count": 2,
+    "supplier_name": "RAIPUR ELECTRONICS PVT. LTD.",
+    "buyer_name": "VISHAL KUMAR ROY",
+    "raw_text_sneak": "TAX INVOICE CUM DELIVERY CHALLAN Original for Recipient\nRAIPUR ELECTRONICS PVT. LTD.\nSERAMPORE\nAddress:450, G.T.ROAD , MAHESH , SERAMPORE , HOOGHLY:712202\nPhone: 9903134111 ; 9903145111 Email: enquiry@raipurelectronics.comGSTIN NO :19AACCR9735Q1ZF\nType of Invoice : FINANCE Transportation Mode : By Road\nInvoice No. : SRW/SA2425/01368 Vehicle No. : VAN\nInvoice Date : 24-04-2024 Date of Supply : 24-04-2024\nAgainst Order No : SRW/SO2425/01351 Place of Supply : WEST BENGAL(19)\nOder Date : 23-04-2024 "
+}

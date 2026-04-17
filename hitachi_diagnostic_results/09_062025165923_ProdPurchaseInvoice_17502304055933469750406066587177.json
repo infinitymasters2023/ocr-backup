@@ -1,0 +1,19 @@
+{
+    "file": "09_062025165923_ProdPurchaseInvoice_17502304055933469750406066587177.jpg",
+    "detected_header": {
+        "invoice_no": "",
+        "invoice_date": ""
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 0,
+    "supplier_name": "NAVRANG",
+    "buyer_name": "",
+    "raw_text_sneak": "\u00b0\n/\n. [TAR INVOICE |\nNAVRANG |\n/ m,\nTotal 1NO 2 65.50\n: Loo Suaty Bese Thousand Five Hundred Oaly Total .\n@ fy ONEPLUS 68 s08 4.995 78 PP 9g.\nGENERAL '\u201d AITACHY WOLTAS\"\u2122\u201d Qa\u2019 \u201cPW BAKI\n<*> -\n=\u201d @ic MESts) \u201cMihi Bosc\n- SONY  Ketiinator MITSUBISH| G2\n<7 or ae _ for NAVRANG AUDIO VIDEO\neg Oven copy ot 6. _ I\npromvara Ovencre corr tO\"\nGalaxy Z Fold6\n"
+}

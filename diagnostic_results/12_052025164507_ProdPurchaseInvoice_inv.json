@@ -1,0 +1,16 @@
+{
+    "file": "12_052025164507_ProdPurchaseInvoice_inv.jpg",
+    "raw_ocr": "OOO\nInvoice No. NC/AP/24-25/5 Dated 2-Apr-24\nRef. No.\n\nNUPUR COMMUNICATION (2023-2024)\n127A NARKEL DANGA MAIN ROAD , KOLKATA-54\n9830873058 / 9903343334\nGSTIN/UIN: 19AKCPK9048G1ZX\nState Name : West Bengal, Code : 19\nE-Mail : nupur.communication.mk@gmail.com\nTax Invoice\nParty : DEBASISH PYNE\n37/H/1 SUREN SARKAR ROAD. KOLKATA - 700010\n7044462279 / 9038535785\nState Name : West Bengal, Code : 19\nDescription of Goods HSN/SAC | Quantity | Rae Pe] Amount\nNo.\n1 | HITACHI 1.5TON 3S INV A/C 1.00 PICES| 30,859.38] PICES 30,859.38\nOUTDOOR RAC.318WCBIE\nBatch: 230873187 1.00 PICES\nRASE318PCBIB\n30,859.39\nCGST 14% 14) % 4,320.31\nSGST 14% 14|% 4,320.31\nLess: ROUND OFF (-)0.01\nTDFC Pies DWank_\nF ' nane ce. AY :\n~ Total 200PIcES; =| | & 39,500.00\nAmount Chargeable (in words) E&OE\nINR Thirty Nine Thousand Five Hundred Only\n~~\" HSNISAC \u201c\u201d Taxable ~ Central Tax \u201cStateTax_ = sTotal\nee . __ Value Rate Amount Rate | | Amount Tax Amount\npot 80,859.39] 14% 4,320.31] 14% 4,320.31 8,640.62\nTotal] 30,859.39 4,320.31| __ 4,320.31 8,640.62\nTax Amount (in words) : INR Eight Thousand Six Hundred Forty and Sixty Two pai VA 24 LON\nDeclaration for NUPUR COMMUNI kon ON 2024)\nWe declare that this invoice shows the actual price of (Zao \\\nthe goods described and that ail particulars are true and (BA sovasal 75 ,\ncorrect. ey Sdhatory\nThis is a Computer Generated Invoice ange\n",
+    "samsung_repair": {
+        "detected": false,
+        "score": 1
+    },
+    "samsung_invoice": {
+        "invoice_no": "",
+        "buyer": ""
+    },
+    "oppo_repair": {
+        "order_number": "",
+        "sum": "200.00"
+    }
+}

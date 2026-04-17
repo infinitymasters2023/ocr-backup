@@ -1,0 +1,19 @@
+{
+    "file": "03_092025168803_ProdPurchaseInvoice_1000197314.jpg",
+    "detected_header": {
+        "invoice_no": "",
+        "invoice_date": ""
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 1,
+    "supplier_name": "\u2018 . eee",
+    "buyer_name": "",
+    "raw_text_sneak": "\u2018 . eee\n;\n; : S =|\n, { : VERE y\ni | . oo HITACHI _ _ _ neous ,\n: _ se, _\u2014_ \u2014\u2014\u2014\u2014 \u2014 a ee : ; v\n; .\n"
+}

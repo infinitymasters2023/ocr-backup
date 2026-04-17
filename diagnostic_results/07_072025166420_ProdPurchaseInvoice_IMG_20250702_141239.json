@@ -1,0 +1,16 @@
+{
+    "file": "07_072025166420_ProdPurchaseInvoice_IMG_20250702_141239.jpg",
+    "raw_ocr": "RAIPUR ELECIBONICS pyt Lrp.\nSERAMPORE\nHESH , Sey\nAddiess: 450, Gt BORD att Ema geo MOOGHLY : 712202\nPhone. 9903134111; 99031 yi MGUITY\u2019dtalpurclectronies Com GSTIN NO: 19AACCI\n\"ansportation M, de:\nType of Invoice : FINANCE Vehicle no ode : By Road\nInvoice No. : SRW/SA2425/00513 Date of sy, ' + WB0307362\nInvoice Date > 10/04/2024 PI Pply + 10/04/2024\naCe Of Supply + WEST BENGAL(19)\nAgainst Order No : SRW/S02425/00345 Fi : BENGAL(\nMancer's Na :\nOder Date > 06/04/2024 me i IOFC FIRST BANK LIMITEC\nMirer 2 RABL KUMAR RAJBHAR on Agu + RABI KUMAR RAJBHAR\nAddress + SYA, GURU GARDEN ROAD SERAMPORE , PRAVE: ress : 82/4, GURU GARDEN ROAD SERAMPORE '\nNAGAR , HOOGHLY NA PIN 712749 NAGAR + HOOGHLY NA 712249 PIN: 712:\n| Contact No : 8100460469, 8777378339 Contact No : 8100460469, 8777378339\nState t WEST BENGAL State Code : 19 State + WEST BENGAL State c\nGSTIN 2 Un-Regstered GSTIN + Un-Registerea\nic Pri Taxable oT CaS x x\n2 ce\n2 [HITACHT- AC > RAK G318PCBISF (IN) - 415i] 1 0.00 0.00] 14.9) 0.00] 14.0 9.00\n(RAC.318WCBIL) 010\n1476500393304 SE?30S43585 ;\nZY 2 [HITACHI - AC - RAC. 31SWCBIE B4arsife 2 28515.62 28515.62]14.0] 3992.19 14.0] 3992.19\n\u201c {RAK.G3i8PCBISF (IN)} 010\n2470590993446 230815578\nTotal: Rupees Thirty Six Tanusand Five Hundred Only z\nPAYMENT\nree eS\nPayment Ref. No Cheque Auth No. Bank Name Card Type BranchName Total Coupon Type\nType Date Coupon\neee\n: Cheque 409783 06/04/2024 UPI sR\n150442\neee\n1 7 ames a\nADVANCE RECEIPT DETAILS\nAdv i ST\nance Receipt No Adv. Receipt Date Adv. I\nCa Receipt ate nav\nCHANGE PRODUCT DETAILS ae\ni Product Name oO\n| _8t Besrintion Qty Rate\nLe oo iRate\nt Me\n| SF Cope: 101036094809 oe\nFitaene 2\n",
+    "samsung_repair": {
+        "detected": false,
+        "score": 1
+    },
+    "samsung_invoice": {
+        "invoice_no": "",
+        "buyer": ""
+    },
+    "oppo_repair": {
+        "order_number": "SRW",
+        "sum": "28515.62"
+    }
+}

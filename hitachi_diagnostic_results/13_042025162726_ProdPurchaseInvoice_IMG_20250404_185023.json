@@ -1,0 +1,19 @@
+{
+    "file": "13_042025162726_ProdPurchaseInvoice_IMG_20250404_185023.jpg",
+    "detected_header": {
+        "invoice_no": "K019242223/00841",
+        "invoice_date": "12/04/2022"
+    },
+    "detected_totals": {
+        "grand_total": "37,947.10",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": ".",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 1,
+    "supplier_name": "AL KHOSLA ELECTRONICS PVT. LTD, Ontacron anes ,",
+    "buyer_name": "",
+    "raw_text_sneak": "i ae\nne var eee\n\u00bb tae TAX INVOICE CUM DELIVERY CHALLAN Original tar kacipiant |\n. AHEE EARS ALE FGNODE\nAL KHOSLA ELECTRONICS PVT. LTD, Ontacron anes ,\n. . fomemakers You can rely an HA\nLe esti ae IN ELECTRONICS & DOMESTIC APPLIANCES BAS FES BOsGIUMONIGIE\ncof if BCKE7ISC1 ZK CIN: U32109W82001PTCO92838 AVEHADNOEKELMORHED\nBRANCH: BECK AGAN SHOWROOM NFFINS .\nBeach Address 37.SYED Aell\u00ae ALL Aye NUE NH: MITHAL YEE TS. Gh ci Sala + 709 91GDEC ACP FEMAIL HKITHLGS\nProng PSOSCRMIOL ZSERCR Las Cra costume-"
+}

@@ -1,0 +1,16 @@
+{
+    "file": "03_092025168803_ProdPurchaseInvoice_1000197314.jpg",
+    "raw_ocr": "\u2018 . eee\n;\n; : S =|\n, { : VERE y\ni | . oo HITACHI _ _ _ neous ,\n: _ se, _\u2014_ \u2014\u2014\u2014\u2014 \u2014 a ee : ; v\n; .\n",
+    "samsung_repair": {
+        "detected": false,
+        "score": 1
+    },
+    "samsung_invoice": {
+        "invoice_no": "",
+        "buyer": ""
+    },
+    "oppo_repair": {
+        "order_number": "",
+        "sum": "0.00"
+    }
+}

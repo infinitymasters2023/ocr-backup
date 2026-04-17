@@ -1,0 +1,19 @@
+{
+    "file": "06_072025166420_ProdPurchaseInvoice_IMG_20250704_185755.jpg",
+    "detected_header": {
+        "invoice_no": "Date",
+        "invoice_date": "06/04/2028"
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 0,
+    "supplier_name": "' RAIPUR ELE CS PVT. LTD",
+    "buyer_name": "+ RABE SUMaR ReaaAt, Name FRAST KUMAR Raita i",
+    "raw_text_sneak": "; ~~ FxXCINVOICE CUM DELIVERY CALLAN\u201d \u2014-\u2014 \u2014onginstorm Redien\nH at r\n' RAIPUR ELE CS PVT. LTD\n\\ .\n| SERAMPORE\nj Adsess 469.67 TAD BAMESE, Sega ae sic 712307\nL Ehoun Shih SLL, ep eS ASH) Ee enue ry itapure ecltos va ot GSTIN NO: 19AACCRI735Q174\nType of Invoice > FINANCE. Transportation Mode: &; Koad _ 7\n' Tavolce No, + SRW/SA2425/00513 Vehicle No. P MABIG S62\n| Invoice Date + 20/04/2024 Date of Supply F IGaeroed |\n| Against Order No + SRW/S02425/00345 Place of Supply POWESL SSnGALEro: |\n| over Dot"
+}

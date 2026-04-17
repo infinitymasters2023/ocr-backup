@@ -1,0 +1,16 @@
+{
+    "file": "08_062025165835_ProdPurchaseInvoice_ROYV.pdf",
+    "raw_ocr": "TAX INVOICE CUM DELIVERY CHALLAN Original for Recipient\nRAIPUR ELECTRONICS PVT. LTD.\nSERAMPORE\nAddress:450, G.T.ROAD , MAHESH , SERAMPORE , HOOGHLY:712202\nPhone: 9903134111 ; 9903145111 Email: enquiry@raipurelectronics.comGSTIN NO :19AACCR9735Q1ZF\nType of Invoice : FINANCE Transportation Mode : By Road\nInvoice No. : SRW/SA2425/01368 Vehicle No. : VAN\nInvoice Date : 24-04-2024 Date of Supply : 24-04-2024\nAgainst Order No : SRW/SO2425/01351 Place of Supply : WEST BENGAL(19)\nOder Date : 23-04-2024 Financer's Name : IDFC FIRST BANK LIMITED -WB\nDetails of Receiver(Billing Address) Details of Consignee(Shipping Address)\nHirer : VISHAL KUMAR ROY Name : VISHAL KUMAR ROY\nAddress : 3, OLD G.T ROAD RISHRA HOOGHLY . PIN: 712248 Address : 3, OLD G.T ROAD RISHRA HOOGHLY . 712248 PIN:\n712248\nContact No : 8444067497, 7980535262 Contact No : 8444067497, 7980535262\nState : WEST BENGAL State Code : 19 State : WEST BENGAL State Code : 19\nGSTIN : Un-Registered GSTIN : Un-Registered\nSl. Taxable CGST CGST SGST SGST\nDescription HSN Qty Basic Price Amount\nNo Value % Amt % Amt\n1 HITACHI - AC - RAK.G318PCBISF (IN) - 84151 1 0.00 0.00 14.0 0.00 14.0 0.00 0.00\n(RAC.318WCBIE) 010\nI1470500094727 SE230Q21780\n2 HITACHI - AC - RAC.318WCBIE - 84151 1 28906.24 28906.24 14.0 4046.88 14.0 4046.88 37000.00\n{RAK.G318PCBISF (IN)} 010\nI1470500093430 230S46319\nCBD 997119 262.72 9.00 23.64 9.00 23.64 310.00\nTotal 2 29168.96 4070.52 4070.52 37310.00\nTotal:Rupees Thirty Seven Thousand Three Hundred Ten Only 37310.00\nP A Y M E N T\nPayment Ref. No Cheque Auth No. Bank Name Card Type Branch Name Total Coupon Type Amount\nType Date Coupon\nCheque 411485 23-04-2024 UPI SR 980.00\n103974\nADVANCE RECEIPT DETAILS\nAdvance Receipt No Adv. Receipt Date Adv. Receipt Value\nEXCHANGE PRODUCT DETAILS\nProduct Name Old Description Qty Rate Value\nFINANCE DETAILS\nSF CODE:101037052093 DBD: 1310.00 PF: 670.00\nFINANCE DUE AMOUNT: 35020.00\nFINANCE DETAILS: .\nCheque/DD in favour of \"RAIPUR ELECTRONICS PVT. LTD.\"\nTerms & Conditions :\n1. Go",
+    "samsung_repair": {
+        "detected": true,
+        "score": 9
+    },
+    "samsung_invoice": {
+        "invoice_no": "",
+        "buyer": ""
+    },
+    "oppo_repair": {
+        "order_number": "SRW",
+        "sum": "2.00"
+    }
+}

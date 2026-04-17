@@ -1,0 +1,171 @@
+﻿Found 5 images.
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644836579.jpg ---
+{
+  "invoice_header": {
+    "invoice_no": "2",
+    "invoice_date": "04-05-2022"
+  },
+  "supplier": {
+    "name": "Orghe Gey",
+    "address": "AX INVOICE, Un WIDE RANGE ELECTRONIC, G/F KH NO, 317 E-18, MAIN ROAD DAYALPUR, EXTN. GPP AGGARWAL SWEETS",
+    "gstin": "07BUYPGO377H127",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": "9268766107"
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "19122900008907",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644850364.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "\u201ca . 7 , non ty",
+    "address": "Bf} = :, + nN 7 tte ee. ole ht, cs \u00a3 FE haa a ch eo eer eee ey",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644864665.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "DREAMLAND MOBILE SHOF ( TAK inva \u2019",
+    "address": "Me ae Miny- 4, noes. an, By wou up ES eet",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644875914.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "Nis 0 3O8D, MARGanus",
+    "address": "nates, sa souhe 246 ECP Le,, oAINUIN OMABE Ge ow",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "Profi Bate 116 2224",
+    "address": "SOURITA GHOSH, SiH GIT ScTIONT. PARA KLAR POST PMN DFE ett Ura, DPTICE SATE MANDIR ANAT AION, a i 1",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644889634.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "aeamtanb oBiLe SHOP e2e25) TO Ml nia %",
+    "address": "cURL Be ere ny 26, we eae a ee Saag, SMU \"et oean 10 . es",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}

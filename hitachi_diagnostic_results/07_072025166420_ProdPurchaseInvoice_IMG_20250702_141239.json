@@ -1,0 +1,19 @@
+{
+    "file": "07_072025166420_ProdPurchaseInvoice_IMG_20250702_141239.jpg",
+    "detected_header": {
+        "invoice_no": "SRW/SA2425/00513",
+        "invoice_date": "10/04/2024"
+    },
+    "detected_totals": {
+        "grand_total": "4,100.00",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": "Thirty Six Tanusand Five Hundred"
+    },
+    "items_count": 1,
+    "supplier_name": "RAIPUR ELECIBONICS pyt Lrp.",
+    "buyer_name": "",
+    "raw_text_sneak": "RAIPUR ELECIBONICS pyt Lrp.\nSERAMPORE\nHESH , Sey\nAddiess: 450, Gt BORD att Ema geo MOOGHLY : 712202\nPhone. 9903134111; 99031 yi MGUITY\u2019dtalpurclectronies Com GSTIN NO: 19AACCI\n\"ansportation M, de:\nType of Invoice : FINANCE Vehicle no ode : By Road\nInvoice No. : SRW/SA2425/00513 Date of sy, ' + WB0307362\nInvoice Date > 10/04/2024 PI Pply + 10/04/2024\naCe Of Supply + WEST BENGAL(19)\nAgainst Order No : SRW/S02425/00345 Fi : BENGAL(\nMancer's Na :\nOder Date > 06/04/2024 me i IOFC FIRST BANK LIMITEC\nM"
+}

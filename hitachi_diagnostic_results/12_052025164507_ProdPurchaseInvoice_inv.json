@@ -1,0 +1,19 @@
+{
+    "file": "12_052025164507_ProdPurchaseInvoice_inv.jpg",
+    "detected_header": {
+        "invoice_no": "NC/AP/24-25/5",
+        "invoice_date": "2-Apr-24"
+    },
+    "detected_totals": {
+        "grand_total": "30,859.39",
+        "taxable_amount": "",
+        "total_cgst": "4",
+        "total_sgst": ",320.31",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 1,
+    "supplier_name": "NUPUR COMMUNICATION (2023-2024)",
+    "buyer_name": "",
+    "raw_text_sneak": "OOO\nInvoice No. NC/AP/24-25/5 Dated 2-Apr-24\nRef. No.\n\nNUPUR COMMUNICATION (2023-2024)\n127A NARKEL DANGA MAIN ROAD , KOLKATA-54\n9830873058 / 9903343334\nGSTIN/UIN: 19AKCPK9048G1ZX\nState Name : West Bengal, Code : 19\nE-Mail : nupur.communication.mk@gmail.com\nTax Invoice\nParty : DEBASISH PYNE\n37/H/1 SUREN SARKAR ROAD. KOLKATA - 700010\n7044462279 / 9038535785\nState Name : West Bengal, Code : 19\nDescription of Goods HSN/SAC | Quantity | Rae Pe] Amount\nNo.\n1 | HITACHI 1.5TON 3S INV A/C 1.00 PICES| 30,"
+}

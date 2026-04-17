@@ -1,0 +1,171 @@
+﻿Found 5 images.
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644836579.jpg ---
+{
+  "invoice_header": {
+    "invoice_no": "2",
+    "invoice_date": "04-05-2022"
+  },
+  "supplier": {
+    "name": "EC ONIC",
+    "address": "Un G/F KH NO, 317 \u20ac-18, MAIN ROAD DAYALPUR, EXTN. OPP AGGARWAL SWEETS, A DELHI - 110094",
+    "gstin": "O7BUYPG0377H127",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": "9268766107"
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "DCB BANK LIMITED",
+    "account_no": "19122900006907",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644850364.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "\u00b0 - 1 *",
+    "address": "! : ~ . - \u00bb, tad \u2018 . . @ te, . rk ma",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": "9327090000"
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644864665.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "DREAMLANO NOBRE SHOP 12076 25) ang",
+    "address": "He BAR! \u2018Sm \u2018asp, A PAG Lies ae Mey, deep WNT pace -",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644875914.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "ay &50Ny .",
+    "address": "- west \u00b0 wn, . -- _ ices . asia ty, _ _ sul ane",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}
+
+--- C:\Users\techm\.gemini\antigravity\brain\cab4d0f0-a35b-44f6-b373-4f41e20321f3\media__1775644889634.png ---
+{
+  "invoice_header": {
+    "invoice_no": "",
+    "invoice_date": ""
+  },
+  "supplier": {
+    "name": "Ps, SA.",
+    "address": "Tan ing, *, DREAMLAND MOBRE SHOP 12024 281 fai ae, 3 o 20 May 24",
+    "gstin": "",
+    "mobile": ""
+  },
+  "buyer": {
+    "name": "",
+    "address": "",
+    "gstin": "",
+    "mobile": ""
+  },
+  "items": [],
+  "totals": {
+    "grand_total": "",
+    "taxable_amount": "",
+    "total_cgst": "",
+    "total_sgst": "",
+    "total_igst": ""
+  },
+  "financials": {
+    "bank_name": "",
+    "account_no": "",
+    "ifsc_code": "",
+    "financier": ""
+  }
+}

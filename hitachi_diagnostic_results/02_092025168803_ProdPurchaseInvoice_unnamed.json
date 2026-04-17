@@ -1,0 +1,19 @@
+{
+    "file": "02_092025168803_ProdPurchaseInvoice_unnamed.jpg",
+    "detected_header": {
+        "invoice_no": "",
+        "invoice_date": ""
+    },
+    "detected_totals": {
+        "grand_total": "39,500.00",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": "Thirty Nine Thousands Five Hundreds"
+    },
+    "items_count": 0,
+    "supplier_name": "nv & SONS - See",
+    "buyer_name": "",
+    "raw_text_sneak": "nv & SONS - See\nSOLER TA OSE\n<A h :\n: ese tapaes WAN SAE Sg ie H ,\nVEDACTIE MCT ST LOUSSIEREE SONS fasta Lib . . \u2018 .\nek ee TT aes tatat 7 sass os\n: oo. Be tnt way\n: Unt a320.M\nee ooo is\n: t scat Se\nDoo ee nee\noe ee + Sout S08),\nJamount In Word : Thirty Nine Thousands Five Hundreds Only A\nLapeith Muougie Wlovnat tute 1\n[Dispatch Person: BINOD KHETROPAL re |\nfor BM & Sons;\nooctarati for BM & Sons\nmice declare that ttus invoice snows the actual pace of ne fa\noads descrited ard that all particulars "
+}

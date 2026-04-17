@@ -1,0 +1,19 @@
+{
+    "file": "04_072025167053_ProdPurchaseInvoice_IMG20250725WA00091.jpg",
+    "detected_header": {
+        "invoice_no": "",
+        "invoice_date": "20-Mey 24"
+    },
+    "detected_totals": {
+        "grand_total": "",
+        "taxable_amount": "",
+        "total_cgst": "",
+        "total_sgst": "",
+        "total_igst": "",
+        "amount_in_words": ""
+    },
+    "items_count": 1,
+    "supplier_name": "DREAMLAND MOBILE SHOP (2074.25) 8 faint",
+    "buyer_name": "",
+    "raw_text_sneak": "Tax Inve, gc\nDREAMLAND MOBILE SHOP (2074.25) 8 faint\nFULBARI oy yan 203 20-Mey 24\nIALPA'GUR rns inet Aa\nWo.993288301! BOVIS I I2u wt\nISEN UN SPEUGESI4 THEN No 8 Dae totem ete\nwale Rare West Beral Cade 16 )\np Mal seam ardrot leTWLA Sgr com ino fea\nceongagnce SAP IN. cape 708\n1OFC FIRST BANK FINANCE 1 genoeeho Deter oe\nSU CUR\nSue Nate west Beagat Cove Mt . lusaws\nto RST BANK coreomos\nFil 1\nUBHANKAR ROY (IDFC\nsee yan aH FULRARL u + got boney\nPS aos\nWo EMMY a\nsive Name veest Berga: Coce 19\ns dese: p"
+}

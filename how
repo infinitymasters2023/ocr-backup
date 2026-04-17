@@ -1,0 +1,232 @@
+[33mcommit 30a98cf01273a171eca0cb8d60fce1d1fae246ec[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Fri Mar 20 12:47:21 2026 +0530
+
+    new changes by YAshh
+
+[33mcommit 0462e0a83eebe31d78546e14690db425e7a42e49[m
+Merge: 5642c8d 7affc4a
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Thu Mar 19 15:17:32 2026 +0530
+
+    Merge branch 'main' of https://github.com/infinitymasters2023/python-text-ocr
+
+[33mcommit 5642c8d2b526f7e5e8ee39fb2aa838636ac1ff55[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Thu Mar 19 15:17:26 2026 +0530
+
+    changes by nikhil
+
+[33mcommit 7affc4aadfc8b79b1187bbb01f90b54cedb02704[m
+Merge: fbcd8c9 08b53f4
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Thu Mar 19 15:15:51 2026 +0530
+
+    Merge branch 'main' of https://github.com/infinitymasters2023/python-text-ocr
+
+[33mcommit fbcd8c93da3815d54de1a979389773b56afa9cc8[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Thu Mar 19 15:15:12 2026 +0530
+
+    xiomi infotel invoice
+
+[33mcommit 08b53f495c5eb915b8ed70316801519f4990ea57[m
+Merge: bf1f2ee 29c5633
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Thu Mar 19 15:09:25 2026 +0530
+
+    resolved merge conflict + added format 1 & 2 logic
+
+[33mcommit bf1f2ee83012c3488520f15ccc1699063f94b86b[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Thu Mar 19 15:05:05 2026 +0530
+
+    my local changes - invoice format 1 & 2
+
+[33mcommit 29c5633169c6664fb8efd7fda12062033f29eb24[m
+Merge: 19f6333 c16cc57
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Thu Mar 19 10:59:53 2026 +0530
+
+    Merge branch 'main' of https://github.com/infinitymasters2023/python-text-ocr
+
+[33mcommit 19f63338f39742f7d0c0285b7acd392fd9367ead[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Thu Mar 19 10:58:38 2026 +0530
+
+    changes made by nikhil
+
+[33mcommit c16cc574cc93486ebeb8962d86557bf2deb8c5dc[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Wed Mar 18 17:08:29 2026 +0530
+
+    Infotel format 1 done
+
+[33mcommit 7abefd61fc9348b33a5629ec13783a073e10e4f4[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Wed Mar 18 17:30:01 2026 +0530
+
+    changes made by Nikhil
+
+[33mcommit 7bce0c5f0f2951a073e7c6101903f61005a0fd31[m
+Merge: f25fa80 9f1867c
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Wed Mar 18 17:07:48 2026 +0530
+
+    Merge branch 'main' of https://github.com/infinitymasters2023/python-text-ocr
+
+[33mcommit f25fa807c436936e3a572c5dcfdb9d543494d2ba[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Wed Mar 18 17:07:32 2026 +0530
+
+    changes made by Nikhil
+
+[33mcommit 9f1867ceb55f8e84644d4084e6ee1ac597f9e5e9[m
+Merge: a03d3ca 4e15fca
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Wed Mar 18 16:08:16 2026 +0530
+
+    Merge branch 'main' of https://github.com/infinitymasters2023/python-text-ocr
+
+[33mcommit a03d3ca190a4b0ecebb37c0fddfac0e0b0cc4e92[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Wed Mar 18 16:05:56 2026 +0530
+
+    enhanced xiomi.py
+
+[33mcommit 4e15fca5be8cd2dcaa886b3109ed017352494c1c[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Wed Mar 18 14:58:27 2026 +0530
+
+    Final update: Fixed Sony, added Panasonic and refined OCR logic
+
+[33mcommit 57d562cb69bb995f4f8eea923b1b986dfd5b5ee0[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Wed Mar 18 12:11:59 2026 +0530
+
+    changes by Yashh
+
+[33mcommit 844f1abc1162c6b3369749c5366a421a05494fb2[m
+Merge: bca3791 06e5460
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Wed Mar 18 09:13:36 2026 +0530
+
+    Merge branch 'main' of https://github.com/infinitymasters2023/python-text-ocr
+
+[33mcommit 06e546045f5c393c3e1e7c9410c4ba01a82b4dc4[m
+Merge: ca287ce 0ffc6e9
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Tue Mar 17 16:22:24 2026 +0530
+
+    Merge pull request #3 from infinitymasters2023/aayush
+    
+    3 formats of xiomi
+
+[33mcommit 0ffc6e976ae5c410aaf4a151f9ce50336a43d465[m[33m ([m[1;31morigin/aayush[m[33m)[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Tue Mar 17 16:21:29 2026 +0530
+
+    3 formats of xiomi
+
+[33mcommit ca287ce0e33f2bbb257903957aba203c37cda5d0[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Tue Mar 17 14:14:49 2026 +0530
+
+    removed unwanted files
+
+[33mcommit 60bb9a54049719dffd5b849b10bb9a5fe589bf3c[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Tue Mar 17 13:04:32 2026 +0530
+
+    Refined Sony and Vivo OCR logic for better accuracy
+
+[33mcommit cf1f4fff99f7a836c43e933ece81b676ac23a750[m
+Merge: b3264c8 c50c4b2
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Tue Mar 17 13:04:10 2026 +0530
+
+    Merge pull request #2 from infinitymasters2023/aayush
+    
+    Update invoice parser to handle Tally and Infotel formats
+
+[33mcommit c50c4b237cb6360d493c94060e50fd70f906f879[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Tue Mar 17 13:02:22 2026 +0530
+
+    Update invoice parser to handle Tally and Infotel formats
+
+[33mcommit bca37916873d3e08315988debf6891665d5a63bd[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Mon Mar 16 18:27:17 2026 +0530
+
+    changes by Yashh
+
+[33mcommit b3264c85d379bf85162a99714fd0c68669ae525d[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Mon Mar 16 16:21:03 2026 +0530
+
+    Lg and panasonic
+
+[33mcommit 356302f378acc8698497b6ac473bbcf140ac3a5f[m
+Merge: a2b0cd1 fb16d35
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Mon Mar 16 15:32:48 2026 +0530
+
+    Merge pull request #1 from infinitymasters2023/purana-backup
+    
+    Purana backup
+
+[33mcommit fb16d352e03a5a453b6e21cf3029fe2b753c054d[m[33m ([m[1;31morigin/purana-backup[m[33m)[m
+Merge: 4925b94 a2b0cd1
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Mon Mar 16 15:32:38 2026 +0530
+
+    Merge branch 'main' into purana-backup
+
+[33mcommit a2b0cd121f1ffc97244c07c77121ce945d5fba39[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Mon Mar 16 15:01:06 2026 +0530
+
+    Initial commit - Added Vivo OCR project
+
+[33mcommit 4925b944d8669fda439a34cc1d5b5021bb6b76e9[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Mon Mar 16 14:35:52 2026 +0530
+
+    panasonic
+
+[33mcommit 66aec40db05e2290ad164917db68c7167c70e638[m
+Author: Infinity <techmasters@infinityassurance.com>
+Date:   Mon Mar 16 12:49:15 2026 +0530
+
+    Inoice LG
+
+[33mcommit 7636e14d066266078ba398bad0923a8d892d1432[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Sat Mar 14 17:46:15 2026 +0530
+
+    nnn
+
+[33mcommit 228776208899c1e0c15fa0a4b0893090b20e525c[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Sat Mar 14 17:41:26 2026 +0530
+
+    chnage b y yashh
+
+[33mcommit f2c151042e2530ea7b861e81e96c812dc84c925a[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Sat Mar 14 15:31:09 2026 +0530
+
+    new name added in this
+
+[33mcommit 561d236cf5928ecf57cd365f576c6aad4a13d71d[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Fri Mar 13 17:54:35 2026 +0530
+
+    Fix CORS middleware
+
+[33mcommit af94a99a7ddcc76f69a906b2bd070fb5c570382b[m
+Author: infinitymasters2023 <144238563+infinitymasters2023@users.noreply.github.com>
+Date:   Fri Mar 13 16:06:38 2026 +0530
+
+    
